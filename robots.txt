@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dujeongil-galaxy.github.io/phone-stolen-emergency-guide/sitemap.xml
