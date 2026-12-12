@@ -104,6 +104,31 @@ Call `110` or visit the nearest station. State clearly that the phone was **stol
 
 General emergency reference only. Follow the latest procedures published by your carrier, bank and local police. Issues and PRs with regional differences are welcome.
 
+---
+
+## Friend links
+
+Sister sites by the same author, linked both ways (order follows repo creation date):
+
+- [ShuangxiuGo](https://dujeongil-galaxy.github.io/shuangxiugou/) — company ratings for real days off
+- [Dating Data Fact-Check](https://dujeongil-galaxy.github.io/dating-data-factcheck/) — fact-checking and scam-prevention guide
+- [Why I Like Korea](https://dujeongil-galaxy.github.io/why-i-like-korea/) — on cats, kindness and clear-eyed affection
+- [Putian Hospital List](https://dujeongil-galaxy.github.io/putian-hospital-list/) — public-data list to check before a visit
+- [ETC Fees, Compared](https://dujeongil-galaxy.github.io/etc-fee-comparison/) — what automakers charge for ETC and driver assist
+- [Chengdu Metro: 16 Years](https://dujeongil-galaxy.github.io/chengdu-metro-16-years/) — one line to 758 km, visualised
+- [Do Crabs Feel Pain?](https://dujeongil-galaxy.github.io/crab-pain/) — notes on pain in crustaceans
+- [Japan Incident Records](https://dujeongil-galaxy.github.io/jp-attacks/) — public records of two incidents
+- [Tunnel Fire Escape Guide](https://dujeongil-galaxy.github.io/tunnel-fire-escape/) — single-page version of this topic
+- [After the Camps](https://dujeongil-galaxy.github.io/internet-addiction-camps/) — 2016 Zhaodong internet-addiction-camp case
+- [Tunnel Fire Escape Simulator](https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/) — fire escape simulator game
+- [Visa/Mastercard Balance Ledger](https://dujeongil-galaxy.github.io/visa-mastercard-balance-ledger/) — credit card statement reconciliation
+- [Android Daily Check-in Reminder](https://dujeongil-galaxy.github.io/android-daily-checkin-reminder/) — daily check-in reminder app
+- [GitHub Tutorial](https://dujeongil-galaxy.github.io/git-github-tutorial/) — Git and GitHub getting started
+- [12321 Complaint Guide](https://dujeongil-galaxy.github.io/12321-complaint-guide/) — guide to reporting illegal online content
+- [Vehicle Annual Inspection Rights Guide](https://dujeongil-galaxy.github.io/baoli-nianjian-weiquan/) — vehicle annual inspection rights
+- [Nanjing 223 High-rise Fire](https://dujeongil-galaxy.github.io/nanjing-223-highrise-fire/) — Nanjing high-rise fire records
+- [Investment Formulas](https://dujeongil-galaxy.github.io/investment-formulas/) — investment formulas and calculations
+
 ## License
 
 [MIT](LICENSE)

@@ -104,6 +104,31 @@
 
 一般的な緊急時参考情報です。実際の手続きは通信会社・銀行・現地警察の最新案内に従ってください。地域差の情報はIssue / PRで歓迎します。
 
+---
+
+## リンク
+
+同じ作者の姉妹サイト、相互リンク（リポジトリ作成順）:
+
+- [ShuangxiuGo](https://dujeongil-galaxy.github.io/shuangxiugou/) — 本当の休日を評価する企業評価
+- [Dating Data Fact-Check](https://dujeongil-galaxy.github.io/dating-data-factcheck/) — 出会いデータの事実確認と詐欺防止ガイド
+- [Why I Like Korea](https://dujeongil-galaxy.github.io/why-i-like-korea/) — 猫、優しさ、そして冷静な愛着
+- [Putian Hospital List](https://dujeongil-galaxy.github.io/putian-hospital-list/) — 受診前に調べられる公開データ一覧
+- [ETC Fees, Compared](https://dujeongil-galaxy.github.io/etc-fee-comparison/) — 自動車メーカーのETC・運転支援料金比較
+- [Chengdu Metro: 16 Years](https://dujeongil-galaxy.github.io/chengdu-metro-16-years/) — 一路線が758kmへ、可視化
+- [Do Crabs Feel Pain?](https://dujeongil-galaxy.github.io/crab-pain/) — 甲殻類の痛みに関するノート
+- [Japan Incident Records](https://dujeongil-galaxy.github.io/jp-attacks/) — 二つの事件の公開記録
+- [Tunnel Fire Escape Guide](https://dujeongil-galaxy.github.io/tunnel-fire-escape/) — この話題の1ページ版
+- [After the Camps](https://dujeongil-galaxy.github.io/internet-addiction-camps/) — 2016年棗強事件の記録
+- [Tunnel Fire Escape Simulator](https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/) — 火災脱出シミュレーターゲーム
+- [Visa/Mastercard Balance Ledger](https://dujeongil-galaxy.github.io/visa-mastercard-balance-ledger/) — クレジットカード明細照合
+- [Android Daily Check-in Reminder](https://dujeongil-galaxy.github.io/android-daily-checkin-reminder/) — 毎日チェックインリマインダーアプリ
+- [GitHub Tutorial](https://dujeongil-galaxy.github.io/git-github-tutorial/) — GitとGitHubの入門
+- [12321 Complaint Guide](https://dujeongil-galaxy.github.io/12321-complaint-guide/) — 違法・有害オンラインコンテンツ通報ガイド
+- [Vehicle Annual Inspection Rights Guide](https://dujeongil-galaxy.github.io/baoli-nianjian-weiquan/) — 車検維権ガイド
+- [Nanjing 223 High-rise Fire](https://dujeongil-galaxy.github.io/nanjing-223-highrise-fire/) — 南京高層火災記録
+- [Investment Formulas](https://dujeongil-galaxy.github.io/investment-formulas/) — 投資公式と計算
+
 ## ライセンス
 
 [MIT](LICENSE)

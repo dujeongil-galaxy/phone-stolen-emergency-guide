@@ -121,6 +121,31 @@
 
 欢迎提交 Issue / PR 补充各地差异做法。
 
+---
+
+## 友链
+
+同作者的姐妹站点，互相链接（按仓库创建顺序）：
+
+- [双修狗](https://dujeongil-galaxy.github.io/shuangxiugou/) — 企业年假与休假评价
+- [约会数据事实核查](https://dujeongil-galaxy.github.io/dating-data-factcheck/) — 约会数据核查与反诈指南
+- [我喜欢韩国](https://dujeongil-galaxy.github.io/why-i-like-korea/) — 猫、善良与清醒的依恋
+- [莆田系医院名单](https://dujeongil-galaxy.github.io/putian-hospital-list/) — 就诊前可查的公开数据
+- [ETC 费用比较](https://dujeongil-galaxy.github.io/etc-fee-comparison/) — 车企 ETC 与驾驶辅助收费对比
+- [成都地铁：16 年](https://dujeongil-galaxy.github.io/chengdu-metro-16-years/) — 一条线路到 758 公里，可视化
+- [螃蟹会感到疼痛吗？](https://dujeongil-galaxy.github.io/crab-pain/) — 甲壳类疼痛笔记
+- [日本事件记录](https://dujeongil-galaxy.github.io/jp-attacks/) — 两起事件的公开记录
+- [隧道火灾逃生指南](https://dujeongil-galaxy.github.io/tunnel-fire-escape/) — 该话题单页版
+- [After the Camps](https://dujeongil-galaxy.github.io/internet-addiction-camps/) — 2016 年枣强戒网瘾学校事件记录
+- [隧道火灾逃生模拟器](https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/) — 火灾逃生模拟游戏
+- [Visa/Mastercard 账单对账簿](https://dujeongil-galaxy.github.io/visa-mastercard-balance-ledger/) — 信用卡账单核对
+- [安卓每日打卡提醒](https://dujeongil-galaxy.github.io/android-daily-checkin-reminder/) — 每日打卡提醒 App
+- [GitHub 使用教程](https://dujeongil-galaxy.github.io/git-github-tutorial/) — Git 与 GitHub 入门
+- [12321 举报指南](https://dujeongil-galaxy.github.io/12321-complaint-guide/) — 网络违法违规信息举报指南
+- [车主年检维权指南](https://dujeongil-galaxy.github.io/baoli-nianjian-weiquan/) — 车辆年检维权
+- [南京 223 高层火灾](https://dujeongil-galaxy.github.io/nanjing-223-highrise-fire/) — 南京高层火灾记录
+- [投资公式](https://dujeongil-galaxy.github.io/investment-formulas/) — 投资公式与计算
+
 ## License
 
 [MIT](LICENSE)
