@@ -129,6 +129,31 @@
 - [Nanjing 223 High-rise Fire](https://dujeongil-galaxy.github.io/nanjing-223-highrise-fire/) — 난징 고층 화재 기록
 - [Investment Formulas](https://dujeongil-galaxy.github.io/investment-formulas/) — 투자 공식 및 계산
 
+---
+
+## 링크
+
+같은 저자의 자매 사이트, 상호 링크(저장소 생성일 순서):
+
+- [ShuangxiuGo](https://dujeongil-galaxy.github.io/shuangxiugou/) — 실제 휴가를 평가하는 기업 평가
+- [Dating Data Fact-Check](https://dujeongil-galaxy.github.io/dating-data-factcheck/) — 만남 데이터 사실 확인 및 사기 예방 가이드
+- [Why I Like Korea](https://dujeongil-galaxy.github.io/why-i-like-korea/) — 고양이, 친절함, 그리고 냉정한 애착
+- [Putian Hospital List](https://dujeongil-galaxy.github.io/putian-hospital-list/) — 진료 전 확인할 수 있는 공개 데이터
+- [ETC Fees, Compared](https://dujeongil-galaxy.github.io/etc-fee-comparison/) — 자동차 회사가 부과하는 ETC 및 운전자 지원 비용 비교
+- [Chengdu Metro: 16 Years](https://dujeongil-galaxy.github.io/chengdu-metro-16-years/) — 하나의 노선이 758km로, 시각화
+- [Do Crabs Feel Pain?](https://dujeongil-galaxy.github.io/crab-pain/) — 갑각류 통증에 관한 노트
+- [Japan Incident Records](https://dujeongil-galaxy.github.io/jp-attacks/) — 두 사건의 공개 기록
+- [Tunnel Fire Escape Guide](https://dujeongil-galaxy.github.io/tunnel-fire-escape/) — 이 주제의 단일 페이지 버전
+- [After the Camps](https://dujeongil-galaxy.github.io/internet-addiction-camps/) — 2016년 자오창 인터넷 중독 캠프 사건 기록
+- [Tunnel Fire Escape Simulator](https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/) — 화재 탈출 시뮬레이션 게임
+- [Visa/Mastercard Balance Ledger](https://dujeongil-galaxy.github.io/visa-mastercard-balance-ledger/) — 신용카드 명세서 대조
+- [Android Daily Check-in Reminder](https://dujeongil-galaxy.github.io/android-daily-checkin-reminder/) — 매일 체크인 알림 앱
+- [GitHub Tutorial](https://dujeongil-galaxy.github.io/git-github-tutorial/) — Git 및 GitHub 입문
+- [12321 Complaint Guide](https://dujeongil-galaxy.github.io/12321-complaint-guide/) — 불법 온라인 콘텐츠 신고 가이드
+- [Vehicle Annual Inspection Rights Guide](https://dujeongil-galaxy.github.io/baoli-nianjian-weiquan/) — 차량 연례 검사 권리 가이드
+- [Nanjing 223 High-rise Fire](https://dujeongil-galaxy.github.io/nanjing-223-highrise-fire/) — 남京 고층 화재 기록
+- [Investment Formulas](https://dujeongil-galaxy.github.io/investment-formulas/) — 투자 공식 및 계산
+
 ## 라이선스
 
 [MIT](LICENSE)
