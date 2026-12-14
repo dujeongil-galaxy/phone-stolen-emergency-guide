@@ -120,6 +120,7 @@
 - [Japan Incident Records](https://dujeongil-galaxy.github.io/jp-attacks/) — 두 사건의 공개 기록
 - [Tunnel Fire Escape Guide](https://dujeongil-galaxy.github.io/tunnel-fire-escape/) — 이 주제의 1페이지 버전
 - [After the Camps](https://dujeongil-galaxy.github.io/internet-addiction-camps/) — 2016년 자오창 사건 기록
+- [자녀 교육 · Switch 환불 논쟁](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/) — 모은 돈으로 산 콘솔이 환불된 자녀 교육 논의
 - [Tunnel Fire Escape Simulator](https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/) — 화재 탈출 시뮬레이션 게임
 - [Visa/Mastercard Balance Ledger](https://dujeongil-galaxy.github.io/visa-mastercard-balance-ledger/) — 신용카드 명세서 대조
 - [Android Daily Check-in Reminder](https://dujeongil-galaxy.github.io/android-daily-checkin-reminder/) — 매일 체크인 알림 앱
@@ -145,6 +146,7 @@
 - [Japan Incident Records](https://dujeongil-galaxy.github.io/jp-attacks/) — 두 사건의 공개 기록
 - [Tunnel Fire Escape Guide](https://dujeongil-galaxy.github.io/tunnel-fire-escape/) — 이 주제의 단일 페이지 버전
 - [After the Camps](https://dujeongil-galaxy.github.io/internet-addiction-camps/) — 2016년 자오창 인터넷 중독 캠프 사건 기록
+- [자녀 교육 · Switch 환불 논쟁](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/) — 모은 돈으로 산 콘솔이 환불된 자녀 교육 논의
 - [Tunnel Fire Escape Simulator](https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/) — 화재 탈출 시뮬레이션 게임
 - [Visa/Mastercard Balance Ledger](https://dujeongil-galaxy.github.io/visa-mastercard-balance-ledger/) — 신용카드 명세서 대조
 - [Android Daily Check-in Reminder](https://dujeongil-galaxy.github.io/android-daily-checkin-reminder/) — 매일 체크인 알림 앱

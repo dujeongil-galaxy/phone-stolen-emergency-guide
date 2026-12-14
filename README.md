@@ -137,6 +137,7 @@
 - [日本事件记录](https://dujeongil-galaxy.github.io/jp-attacks/) — 两起事件的公开记录
 - [隧道火灾逃生指南](https://dujeongil-galaxy.github.io/tunnel-fire-escape/) — 该话题单页版
 - [After the Camps](https://dujeongil-galaxy.github.io/internet-addiction-camps/) — 2016 年枣强戒网瘾学校事件记录
+- [家庭教育 · Switch 退货话题讨论](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/) — 攒钱买主机被退的亲子话题讨论
 - [隧道火灾逃生模拟器](https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/) — 火灾逃生模拟游戏
 - [Visa/Mastercard 账单对账簿](https://dujeongil-galaxy.github.io/visa-mastercard-balance-ledger/) — 信用卡账单核对
 - [安卓每日打卡提醒](https://dujeongil-galaxy.github.io/android-daily-checkin-reminder/) — 每日打卡提醒 App

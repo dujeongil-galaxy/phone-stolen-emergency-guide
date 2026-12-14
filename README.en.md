@@ -120,6 +120,7 @@ Sister sites by the same author, linked both ways (order follows repo creation d
 - [Japan Incident Records](https://dujeongil-galaxy.github.io/jp-attacks/) — public records of two incidents
 - [Tunnel Fire Escape Guide](https://dujeongil-galaxy.github.io/tunnel-fire-escape/) — single-page version of this topic
 - [After the Camps](https://dujeongil-galaxy.github.io/internet-addiction-camps/) — 2016 Zhaodong internet-addiction-camp case
+- [Parenting: The Switch Refund Debate](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/) — parenting and gaming-view discussion after a saved-up console was refunded
 - [Tunnel Fire Escape Simulator](https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/) — fire escape simulator game
 - [Visa/Mastercard Balance Ledger](https://dujeongil-galaxy.github.io/visa-mastercard-balance-ledger/) — credit card statement reconciliation
 - [Android Daily Check-in Reminder](https://dujeongil-galaxy.github.io/android-daily-checkin-reminder/) — daily check-in reminder app
