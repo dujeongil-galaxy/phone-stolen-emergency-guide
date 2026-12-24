@@ -1,5 +1,7 @@
 # 휴대폰을 도난당했을 때 가장 먼저 할 일: SIM 정지·결제 동결·경찰 신고 30분 체크리스트
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 > 휴대폰을 잃어버리거나 도난당한 뒤 30분이 실제 손실 규모를 결정합니다. 먼저 SIM을 정지하고, 다음으로 돈을 묶고, 마지막에 경찰에 신고하세요. 아래 번호는 중국 본토 기준입니다.
 
 **언어**: [中文](README.md) ｜ [English](README.en.md) ｜ [日本語](README.ja.md) ｜ [한국어](README.ko.md)

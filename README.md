@@ -1,5 +1,7 @@
 # 手机被偷了第一时间怎么办：挂失、冻结、报警的 30 分钟应急清单
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 > 手机丢失 / 被盗后的 30 分钟内该做什么：挂失 SIM 卡、冻结支付与银行卡、报警取证。一份能直接照着做、号码能直接拨的应急清单。
 
 **语言**：[中文](README.md) ｜ [English](README.en.md) ｜ [日本語](README.ja.md) ｜ [한국어](README.ko.md)

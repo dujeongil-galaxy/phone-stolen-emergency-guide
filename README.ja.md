@@ -1,5 +1,7 @@
 # スマホを盗まれた直後にやるべきこと：SIM停止・決済凍結・警察届出の30分チェックリスト
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 > スマホを失くした／盗まれた直後の30分で、被害の大きさはほぼ決まります。まずSIMを止め、次にお金を止め、最後に警察へ。下記の番号は中国本土のものです。
 
 **言語**：[中文](README.md) ｜ [English](README.en.md) ｜ [日本語](README.ja.md) ｜ [한국어](README.ko.md)

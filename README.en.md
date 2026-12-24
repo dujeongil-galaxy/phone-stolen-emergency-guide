@@ -1,5 +1,7 @@
 # What to Do First When Your Phone Is Stolen: A 30-Minute Emergency Checklist
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 > Your phone is gone. The first 30 minutes decide how much you actually lose. Freeze the SIM card, freeze the money, then call the police — in that order. Hotlines below are for mainland China.
 
 **Language**: [中文](README.md) ｜ [English](README.en.md) ｜ [日本語](README.ja.md) ｜ [한국어](README.ko.md)
